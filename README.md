@@ -85,7 +85,3 @@ resource "googleworkspace_group_members" "engineering" {
   }
 }
 ```
-
-## Contributing
-
-See [CONTRIBUTING.md](CONTRIBUTING.md) for the development setup, test workflow, and release process.
