@@ -94,4 +94,4 @@ Clone or browse these repos to compare schema choices, CRUD implementations, and
 ## CI
 
 - PR: lint + test + build (GitHub Actions)
-- Release: semantic-release + goreleaser on push to main
+- Release: release-please + goreleaser on push to main
