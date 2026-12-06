@@ -44,7 +44,7 @@ On a 404, `Read` should call `resp.State.RemoveResource(ctx)` and return; `Delet
 
 ## Commits
 
-Commits follow [Conventional Commits](https://www.conventionalcommits.org) and require a [DCO](https://developercertificate.org) sign-off:
+Commits follow [Conventional Commits](https://www.conventionalcommits.org) and require a [DCO](https://developercertificate.org) sign-off, except release commits that the release GitHub App creates:
 
 ```bash
 git commit -s -m "fix(group): correct alias ordering"
