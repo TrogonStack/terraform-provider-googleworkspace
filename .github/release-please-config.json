@@ -3,6 +3,7 @@
   "bootstrap-sha": "01323931c9ef3c2e646eafe3cebe0ef700f98e10",
   "packages": {
     ".": {
+      "initial-version": "0.1.0",
       "release-type": "go",
       "package-name": "terraform-provider-googleworkspace",
       "include-component-in-tag": false,
